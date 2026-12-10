@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+# real addresses stay local; the repo is public
+inventory/hosts.toml

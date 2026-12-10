@@ -1,0 +1,48 @@
+# Copy to inventory/hosts.toml (git-ignored) and fill in real addresses.
+# This repo is public: never commit real hostnames, IPs or credentials.
+
+[[host]]
+name = "primary"
+role = "workstation"
+os = "windows"
+address = "192.0.2.10"
+streamer = "vibepollo"      # vibepollo | sunshine | none
+gpu = "RX 6700 XT"
+
+[[host]]
+name = "compute"
+role = "llm-server"
+os = "windows"
+address = "192.0.2.11"
+streamer = "vibepollo"
+gpu = "Radeon Pro W6600"
+
+[[host]]
+name = "media"
+role = "media-server"
+os = "ubuntu"
+address = "192.0.2.12"
+streamer = "sunshine"
+
+[[host]]
+name = "deck"
+role = "linux-dev"
+os = "steamos"
+address = "192.0.2.13"
+streamer = "sunshine"
+
+[[host]]
+name = "nas"
+role = "storage"
+os = "truenas"
+address = "192.0.2.14"
+streamer = "none"
+web = "https://192.0.2.14"
+
+[[host]]
+name = "frame"
+role = "headset"
+os = "steamos-frame"
+address = "frame"
+streamer = "none"
+ssh = true
