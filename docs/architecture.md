@@ -79,10 +79,12 @@ plain C++/OpenXR/Vulkan on Linux Arm64).
 Open risks:
 
 1. Vibepollo for Frametop is "tested on an NVIDIA card". Both Windows boxes
-   are AMD. Sunshine-family AMF encoding is mature, but AMD virtual display
-   behaviour needs a real test on the primary PC first.
-2. Windows 10 IoT LTSC: Vibepollo's virtual display driver needs to load on
-   it. To be checked on the first install.
+   are AMD. 2026-12-10, primary PC: installed cleanly; it picked the
+   RX 6700 XT (1002:73df) and found h264_amf and hevc_amf (AV1 is not
+   available on RDNA2, as expected). Still to test: virtual displays from the
+   Frame, and four streams at once.
+2. Windows 10 IoT LTSC: both virtual display drivers (SudoVDA 1.10.9 and the
+   Sunshine VDD 1.6.5) installed and loaded on the primary PC.
 3. Four or more simultaneous 4K streams: bandwidth and headset decode limits.
    Plan on 1440p virtual displays for secondary machines.
 
